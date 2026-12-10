@@ -1,0 +1,64 @@
+# Books data file
+# Grouped by author. An author with one book renders as a single card;
+# an author with several books renders as a group under the author's name.
+# Covers live in assets/images/books/
+
+- author: "Simon Sinek"
+  books:
+    - title: "The Infinite Game"
+      cover: "infinite-game.jpg"
+      goodreads: "https://www.goodreads.com/book/show/38390751-the-infinite-game"
+      venue: "Portfolio/Penguin, 2019"
+      note: "A must-read for anyone working with people — in business, academia, or the lab."
+
+- author: "Rosamund Stone Zander, Benjamin Zander"
+  books:
+    - title: "The Art of Possibility"
+      cover: "art-of-possibility.jpg"
+      goodreads: "https://www.goodreads.com/book/show/85697.The_Art_of_Possibility"
+      venue: "Harvard Business School Press, 2000"
+      note: "A short, joyful guide to leadership and creativity."
+
+- author: "Richard Dawkins"
+  books:
+    - title: "The Selfish Gene"
+      cover: "selfish-gene.jpg"
+      goodreads: "https://www.goodreads.com/book/show/61535.The_Selfish_Gene"
+      venue: "Oxford University Press, 1976"
+      note: "The gene's-eye view of evolution that changed how biologists think."
+    - title: "The Blind Watchmaker"
+      cover: "blind-watchmaker.jpg"
+      goodreads: "https://www.goodreads.com/book/show/117047.The_Blind_Watchmaker"
+      venue: "W. W. Norton, 1986"
+      note: "Dawkins at his best. A classic for everyone, not only for biologists."
+    - title: "The Extended Phenotype"
+      cover: "extended-phenotype.jpg"
+      goodreads: "https://www.goodreads.com/book/show/61538.The_Extended_Phenotype"
+      venue: "Oxford University Press, 1982"
+      note: "Dawkins' deepest book. The real sequel to The Selfish Gene."
+
+- author: "Itai Yanai, Martin Lercher"
+  books:
+    - title: "The Society of Genes"
+      cover: "society-of-genes.jpg"
+      goodreads: "https://www.goodreads.com/book/show/26264769-the-society-of-genes"
+      venue: "Harvard University Press, 2016"
+      note: "Genes as a society of cooperating and competing agents. A fresh lens on the genome."
+
+- author: "Siddhartha Mukherjee"
+  books:
+    - title: "The Emperor of All Maladies"
+      cover: "emperor-of-all-maladies.jpg"
+      goodreads: "https://www.goodreads.com/book/show/7170627-the-emperor-of-all-maladies"
+      venue: "Scribner, 2010"
+      note: "A biography of cancer, told like a novel. Essential for anyone in cancer research."
+    - title: "The Gene"
+      cover: "the-gene.jpg"
+      goodreads: "https://www.goodreads.com/book/show/27276428-the-gene"
+      venue: "Scribner, 2016"
+      note: "The history of the gene, from Mendel to CRISPR, with a deeply personal thread."
+    - title: "The Song of the Cell"
+      cover: "song-of-the-cell.jpg"
+      goodreads: "https://www.goodreads.com/book/show/60321392-the-song-of-the-cell"
+      venue: "Scribner, 2022"
+      note: "The cell as the unit of life and medicine. A fitting close to the trilogy."
