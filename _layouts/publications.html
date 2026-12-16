@@ -95,6 +95,13 @@ layout: default
       <li>npj Systems Biology and Applications</li>
     </ul>
     </details>
+    <script>
+      document.querySelector('.peer-review').addEventListener('toggle', function () {
+        if (this.open) {
+          this.querySelector('.peer-review-list').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        }
+      });
+    </script>
     <style>
       .peer-review summary {
         cursor: pointer;
