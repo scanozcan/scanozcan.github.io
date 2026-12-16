@@ -80,7 +80,8 @@ layout: default
     </div>
     {% endif %}
 
-    <h2>Peer Review</h2>
+    <details class="peer-review">
+    <summary><h2>Peer Review</h2></summary>
     <ul class="peer-review-list">
       <li>Molecular Cancer</li>
       <li>Journal of Experimental &amp; Clinical Cancer Research</li>
@@ -93,7 +94,25 @@ layout: default
       <li>Scientific Reports</li>
       <li>npj Systems Biology and Applications</li>
     </ul>
+    </details>
     <style>
+      .peer-review summary {
+        cursor: pointer;
+        list-style: none;
+      }
+      .peer-review summary::-webkit-details-marker {
+        display: none;
+      }
+      .peer-review summary h2 {
+        display: inline;
+      }
+      .peer-review summary h2::after {
+        content: " \25B8";
+        font-size: 0.8em;
+      }
+      .peer-review[open] summary h2::after {
+        content: " \25BE";
+      }
       .peer-review-list {
         list-style: none;
         padding: 0;
