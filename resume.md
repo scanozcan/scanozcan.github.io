@@ -101,6 +101,5 @@ permalink: /resume/
     <li><a href="{{ '/general/2026/02/06/music-albums.html' | relative_url }}" class="secret-link">Classical music & piano</a></li>
     <li>Stand-up comedy</li>
     <li>Independent films</li>
-    <li>Ancient history</li>
   </ul>
 </div>
