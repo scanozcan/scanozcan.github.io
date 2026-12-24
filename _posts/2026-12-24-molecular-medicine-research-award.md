@@ -11,7 +11,7 @@ categories: news
 
 Our [article](https://doi.org/10.1186/s12964-026-02865-5) on the metabolic dependencies of cells with centrosome amplification won first place in the [Professor Turgay İsbir Distinguished Molecular Medicine Research Awards](https://molmedcongress.com/en/odul), presented by the Turkish Society of Molecular Medicine at the XI International Molecular Medicine Congress in Istanbul.
 
-Thanks to all co-authors, and to Beste for receiving the award!
+Thanks to all co-authors, especially Beste, who accepted the award at the congress!
 
 </div>
 </div>
