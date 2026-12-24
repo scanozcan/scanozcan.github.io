@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Distinguished Molecular Medicine Research Award"
+title: "Distinguished Molecular Medicine Research Article Award"
 date: 2026-12-24
 categories: news
 ---
